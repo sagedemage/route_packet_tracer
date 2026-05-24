@@ -1,0 +1,23 @@
+[project]
+name = "route_packet_tracer"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Salmaan Saeed"}
+]
+requires-python = ">=3.14,<4"
+dependencies = [
+    "scapy (>=2.7.0,<3.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "deptry (>=0.25.1,<0.26.0)"
+]
+
+[tool.poetry]
+package-mode = false
