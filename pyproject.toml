@@ -5,7 +5,7 @@ description = ""
 authors = [
     {name = "Salmaan Saeed"}
 ]
-requires-python = ">=3.14,<4"
+requires-python = ">=3.13,<4"
 dependencies = [
     "scapy (>=2.7.0,<3.0.0)"
 ]
